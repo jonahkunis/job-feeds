@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-11-29T20:35:50Z",
- "count": 44,
+ "fetched_at": "2026-12-01T02:14:50Z",
+ "count": 46,
  "jobs": [
   {
    "company": "figma",
@@ -102,12 +102,21 @@
    "new_since_last_run": false
   },
   {
+   "company": "robinhood",
+   "board": "greenhouse",
+   "title": "Crypto Operations Specialist",
+   "location": "Menlo Park, CA; New York, NY",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407",
+   "posted_or_updated": "2026-11-30T17:23:46-05:00",
+   "new_since_last_run": true
+  },
+  {
    "company": "coinbase",
    "board": "greenhouse",
    "title": "Brand Partnership Associate, Sports",
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156",
-   "posted_or_updated": "2026-11-24T14:27:23-05:00",
+   "posted_or_updated": "2026-11-30T19:07:05-05:00",
    "new_since_last_run": false
   },
   {
@@ -125,7 +134,7 @@
    "title": "Finance & Strategy Analyst, Product",
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8250032?gh_jid=8250032",
-   "posted_or_updated": "2026-10-30T10:40:24-04:00",
+   "posted_or_updated": "2026-11-30T19:46:45-05:00",
    "new_since_last_run": false
   },
   {
@@ -141,18 +150,18 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
-   "location": "Salt Lake City, Utah, United States",
-   "url": "https://www.brex.com/careers/8923923002?gh_jid=8923923002",
-   "posted_or_updated": "2026-11-02T14:49:39-05:00",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8924533002?gh_jid=8924533002",
+   "posted_or_updated": "2026-11-02T14:49:50-05:00",
    "new_since_last_run": false
   },
   {
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8924533002?gh_jid=8924533002",
-   "posted_or_updated": "2026-11-02T14:49:50-05:00",
+   "location": "Salt Lake City, Utah, United States",
+   "url": "https://www.brex.com/careers/8923923002?gh_jid=8923923002",
+   "posted_or_updated": "2026-11-02T14:49:39-05:00",
    "new_since_last_run": false
   },
   {
@@ -188,7 +197,7 @@
    "title": "AV Operations Specialist",
    "location": "New York City, NY",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5383710008",
-   "posted_or_updated": "2026-09-22T21:10:30-04:00",
+   "posted_or_updated": "2026-11-30T19:42:30-05:00",
    "new_since_last_run": false
   },
   {
@@ -197,7 +206,7 @@
    "title": "Business Systems Analyst, New Product Introduction",
    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5416829008",
-   "posted_or_updated": "2026-09-08T19:38:34-04:00",
+   "posted_or_updated": "2026-11-30T19:42:30-05:00",
    "new_since_last_run": false
   },
   {
@@ -206,8 +215,17 @@
    "title": "Discovery Technical Operations Specialist ",
    "location": "San Francisco, CA | New York City, NY",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441896008",
-   "posted_or_updated": "2026-11-17T15:40:36-05:00",
+   "posted_or_updated": "2026-11-30T19:42:30-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "anthropic",
+   "board": "greenhouse",
+   "title": "Onboarding Operations Coordinator",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
+   "posted_or_updated": "2026-11-30T19:44:02-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "anthropic",
@@ -215,7 +233,7 @@
    "title": "Protective Intelligence Analyst ",
    "location": "San Francisco, CA | New York City, NY | Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008",
-   "posted_or_updated": "2026-11-17T13:05:28-05:00",
+   "posted_or_updated": "2026-11-30T19:42:30-05:00",
    "new_since_last_run": false
   },
   {
@@ -224,7 +242,7 @@
    "title": "Analyst, Early Career (Full Stack)",
    "location": "New York, New York, United States; San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003",
-   "posted_or_updated": "2026-11-20T16:03:42-05:00",
+   "posted_or_updated": "2026-11-30T18:14:03-05:00",
    "new_since_last_run": false
   },
   {
@@ -327,21 +345,21 @@
    "new_since_last_run": false
   },
   {
+   "company": "openai",
+   "board": "ashby",
+   "title": "Threat Operations Specialist",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6",
+   "posted_or_updated": "2026-12-01T01:04:47.262+00:00",
+   "new_since_last_run": true
+  },
+  {
    "company": "perplexity",
    "board": "ashby",
    "title": "Associate Product Marketing Manager",
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/Perplexity/08f1a218-bdff-4cdd-aefe-0d55529b1ece",
    "posted_or_updated": "2026-07-15T00:02:44.968+00:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "cursor",
-   "board": "ashby",
-   "title": "Deal Desk Analyst - Americas ",
-   "location": "San Francisco, CA",
-   "url": "https://jobs.ashbyhq.com/cursor/204c679c-d56a-4496-b868-b0b7399d0174",
-   "posted_or_updated": "2026-11-09T21:14:01.189+00:00",
    "new_since_last_run": false
   },
   {
@@ -399,5 +417,7 @@
    "new_since_last_run": false
   }
  ],
- "dead_slugs": []
+ "dead_slugs": [
+  "ashby/cursor (HTTP 404)"
+ ]
 }
