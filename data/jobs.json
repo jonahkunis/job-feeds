@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-02T10:57:06Z",
- "count": 47,
+ "fetched_at": "2026-12-03T15:06:12Z",
+ "count": 41,
  "jobs": [
   {
    "company": "figma",
@@ -36,15 +36,6 @@
    "location": "US",
    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
    "posted_or_updated": "2026-11-19T12:12:18-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "stripe",
-   "board": "greenhouse",
-   "title": "Data Analyst, SF",
-   "location": "San Francisco",
-   "url": "https://stripe.com/jobs/search?gh_jid=8189909",
-   "posted_or_updated": "2026-11-19T12:12:25-05:00",
    "new_since_last_run": false
   },
   {
@@ -98,16 +89,16 @@
    "title": "Accounts Receivable Operations Analyst",
    "location": "Menlo Park, CA",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8379685?t=gh_src=&gh_jid=8379685",
-   "posted_or_updated": "2026-11-13T03:04:43-05:00",
+   "posted_or_updated": "2026-12-02T12:22:11-05:00",
    "new_since_last_run": false
   },
   {
    "company": "robinhood",
    "board": "greenhouse",
    "title": "Crypto Operations Specialist",
-   "location": "Menlo Park, CA; New York, NY",
+   "location": "New York, NY",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407",
-   "posted_or_updated": "2026-11-30T17:23:46-05:00",
+   "posted_or_updated": "2026-12-02T15:32:10-05:00",
    "new_since_last_run": false
   },
   {
@@ -117,15 +108,6 @@
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156",
    "posted_or_updated": "2026-11-30T19:07:05-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "coinbase",
-   "board": "greenhouse",
-   "title": "Broker Dealer Operations, Associate",
-   "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8248775?gh_jid=8248775",
-   "posted_or_updated": "2026-10-30T11:12:54-04:00",
    "new_since_last_run": false
   },
   {
@@ -144,7 +126,7 @@
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
    "posted_or_updated": "2026-12-01T16:05:13-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "coinbase",
@@ -177,9 +159,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Field Marketing Coordinator, Upmarket",
-   "location": "Remote",
+   "location": "United States",
    "url": "https://www.brex.com/careers/8960878002?gh_jid=8960878002",
-   "posted_or_updated": "2026-12-01T11:18:07-05:00",
+   "posted_or_updated": "2026-12-02T16:03:46-05:00",
    "new_since_last_run": false
   },
   {
@@ -231,9 +213,9 @@
    "company": "anthropic",
    "board": "greenhouse",
    "title": "New Hire Onboarding Operations Coordinator",
-   "location": "San Francisco, CA | New York City, NY",
+   "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
-   "posted_or_updated": "2026-12-01T13:29:50-05:00",
+   "posted_or_updated": "2026-12-02T15:07:10-05:00",
    "new_since_last_run": false
   },
   {
@@ -270,33 +252,6 @@
    "location": "Remote, United States",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
    "posted_or_updated": "2026-11-23T18:03:54-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "palantir",
-   "board": "lever",
-   "title": "Operations Analyst - US Government",
-   "location": "New York, NY",
-   "url": "https://jobs.lever.co/palantir/b14585f4-9a68-49e8-97af-3f03f2a6c357",
-   "posted_or_updated": "2022-08-12T19:09:25.888000",
-   "new_since_last_run": false
-  },
-  {
-   "company": "palantir",
-   "board": "lever",
-   "title": "Sales Finance Operations Analyst",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.lever.co/palantir/d505f854-d339-448b-bf7e-46e2f32cff78",
-   "posted_or_updated": "2026-11-02T14:25:01.443000",
-   "new_since_last_run": false
-  },
-  {
-   "company": "palantir",
-   "board": "lever",
-   "title": "Site Reliability Operations Analyst - Commercial",
-   "location": "New York, NY",
-   "url": "https://jobs.lever.co/palantir/5174e95b-2e0a-46f8-8db7-e2c837a0ac94",
-   "posted_or_updated": "2023-11-28T00:21:36.737000",
    "new_since_last_run": false
   },
   {
@@ -372,15 +327,6 @@
    "new_since_last_run": false
   },
   {
-   "company": "replit",
-   "board": "ashby",
-   "title": "Business Operations Analyst",
-   "location": "Foster City, CA",
-   "url": "https://jobs.ashbyhq.com/replit/9b211cc2-dcb2-4902-b84f-a5a2d5d0705f",
-   "posted_or_updated": "2026-11-18T18:19:54.945+00:00",
-   "new_since_last_run": false
-  },
-  {
    "company": "harvey",
    "board": "ashby",
    "title": "Deal Operations Analyst",
@@ -428,6 +374,7 @@
  ],
  "dead_slugs": [
   "greenhouse/udemy (HTTP 404)",
+  "lever/palantir (TimeoutError)",
   "ashby/cursor (HTTP 404)"
  ]
 }
