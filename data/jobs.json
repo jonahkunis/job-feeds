@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-04T20:55:10Z",
- "count": 48,
+ "fetched_at": "2026-12-05T20:33:59Z",
+ "count": 47,
  "jobs": [
   {
    "company": "figma",
@@ -123,6 +123,15 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8971502002?gh_jid=8971502002",
+   "posted_or_updated": "2026-12-03T15:41:27-05:00",
+   "new_since_last_run": false
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Analyst, Banking Operations (Domestic)",
    "location": "New York, New York, United States",
    "url": "https://www.brex.com/careers/8924533002?gh_jid=8924533002",
    "posted_or_updated": "2026-12-01T11:18:04-05:00",
@@ -132,19 +141,10 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8971502002?gh_jid=8971502002",
-   "posted_or_updated": "2026-12-03T15:41:27-05:00",
-   "new_since_last_run": true
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Analyst, Banking Operations (Domestic)",
    "location": "Seattle, Washington, United States",
    "url": "https://www.brex.com/careers/8971503002?gh_jid=8971503002",
    "posted_or_updated": "2026-12-03T15:42:10-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "brex",
@@ -203,15 +203,6 @@
   {
    "company": "anthropic",
    "board": "greenhouse",
-   "title": "New Hire Onboarding Operations Coordinator",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
-   "posted_or_updated": "2026-12-02T15:07:10-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "anthropic",
-   "board": "greenhouse",
    "title": "Protective Intelligence Analyst ",
    "location": "San Francisco, CA | New York City, NY | Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008",
@@ -252,7 +243,7 @@
    "location": "New York, NY",
    "url": "https://jobs.lever.co/palantir/b14585f4-9a68-49e8-97af-3f03f2a6c357",
    "posted_or_updated": "2022-08-12T19:09:25.888000",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "palantir",
@@ -261,7 +252,7 @@
    "location": "Palo Alto, CA",
    "url": "https://jobs.lever.co/palantir/d505f854-d339-448b-bf7e-46e2f32cff78",
    "posted_or_updated": "2026-11-02T14:25:01.443000",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "palantir",
@@ -270,7 +261,7 @@
    "location": "New York, NY",
    "url": "https://jobs.lever.co/palantir/5174e95b-2e0a-46f8-8db7-e2c837a0ac94",
    "posted_or_updated": "2023-11-28T00:21:36.737000",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "ramp",
@@ -342,7 +333,7 @@
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695",
    "posted_or_updated": "2026-12-03T18:15:44.737+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "openai",
@@ -351,7 +342,7 @@
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/openai/c4052d28-33e9-48d1-88f7-cb9c545b6f7a",
    "posted_or_updated": "2026-12-03T18:11:44.449+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "openai",
@@ -360,7 +351,7 @@
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
    "posted_or_updated": "2026-12-04T19:57:48.476+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "openai",
@@ -369,7 +360,7 @@
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b",
    "posted_or_updated": "2026-12-04T19:57:09.720+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "perplexity",
@@ -423,7 +414,7 @@
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf",
    "posted_or_updated": "2026-12-03T19:16:42.731+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "harvey",
