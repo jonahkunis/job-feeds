@@ -1,8 +1,8 @@
-# Job feeds 2026-12-08T02:06:06Z
-44 matching roles, 1 new since last run.
+# Job feeds 2026-12-08T23:35:47Z
+43 matching roles, 1 new since last run.
 
 ## New
-- discord: Strategic Finance Analyst (San Francisco Bay Area) https://job-boards.greenhouse.io/discord/jobs/8865033002
+- anthropic: Technical Solutions Specialist, Data Operations  (New York City, NY; San Francisco, CA) https://job-boards.greenhouse.io/anthropic/jobs/5504612008
 
 ## DEAD slugs (fix in companies.json)
 - greenhouse/udemy (HTTP 404)

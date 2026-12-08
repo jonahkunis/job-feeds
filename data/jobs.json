@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-08T02:06:06Z",
- "count": 44,
+ "fetched_at": "2026-12-08T23:35:47Z",
+ "count": 43,
  "jobs": [
   {
    "company": "discord",
@@ -8,8 +8,8 @@
    "title": "Strategic Finance Analyst",
    "location": "San Francisco Bay Area",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8865033002",
-   "posted_or_updated": "2026-12-07T16:18:20-05:00",
-   "new_since_last_run": true
+   "posted_or_updated": "2026-12-08T14:53:31-05:00",
+   "new_since_last_run": false
   },
   {
    "company": "figma",
@@ -120,15 +120,6 @@
    "new_since_last_run": false
   },
   {
-   "company": "coinbase",
-   "board": "greenhouse",
-   "title": "Specialist, Market Operations",
-   "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8222259?gh_jid=8222259",
-   "posted_or_updated": "2026-10-30T10:44:52-04:00",
-   "new_since_last_run": false
-  },
-  {
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
@@ -203,20 +194,20 @@
   {
    "company": "anthropic",
    "board": "greenhouse",
-   "title": "Discovery Technical Operations Specialist ",
-   "location": "San Francisco, CA | New York City, NY",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441896008",
+   "title": "Protective Intelligence Analyst ",
+   "location": "San Francisco, CA | New York City, NY | Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008",
    "posted_or_updated": "2026-12-01T13:29:50-05:00",
    "new_since_last_run": false
   },
   {
    "company": "anthropic",
    "board": "greenhouse",
-   "title": "Protective Intelligence Analyst ",
-   "location": "San Francisco, CA | New York City, NY | Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008",
-   "posted_or_updated": "2026-12-01T13:29:50-05:00",
-   "new_since_last_run": false
+   "title": "Technical Solutions Specialist, Data Operations ",
+   "location": "New York City, NY; San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
+   "posted_or_updated": "2026-12-08T15:17:38-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "affirm",
