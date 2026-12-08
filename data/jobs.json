@@ -1,7 +1,16 @@
 {
- "fetched_at": "2026-12-06T20:35:37Z",
- "count": 47,
+ "fetched_at": "2026-12-08T02:06:06Z",
+ "count": 44,
  "jobs": [
+  {
+   "company": "discord",
+   "board": "greenhouse",
+   "title": "Strategic Finance Analyst",
+   "location": "San Francisco Bay Area",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8865033002",
+   "posted_or_updated": "2026-12-07T16:18:20-05:00",
+   "new_since_last_run": true
+  },
   {
    "company": "figma",
    "board": "greenhouse",
@@ -107,7 +116,7 @@
    "title": "Marketing Insights Analyst, Growth Marketing",
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
-   "posted_or_updated": "2026-12-01T16:05:13-05:00",
+   "posted_or_updated": "2026-12-07T14:18:12-05:00",
    "new_since_last_run": false
   },
   {
@@ -123,18 +132,18 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8971502002?gh_jid=8971502002",
-   "posted_or_updated": "2026-12-03T15:41:27-05:00",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8924533002?gh_jid=8924533002",
+   "posted_or_updated": "2026-12-01T11:18:04-05:00",
    "new_since_last_run": false
   },
   {
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8924533002?gh_jid=8924533002",
-   "posted_or_updated": "2026-12-01T11:18:04-05:00",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8971502002?gh_jid=8971502002",
+   "posted_or_updated": "2026-12-03T15:41:27-05:00",
    "new_since_last_run": false
   },
   {
@@ -369,42 +378,6 @@
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/Perplexity/08f1a218-bdff-4cdd-aefe-0d55529b1ece",
    "posted_or_updated": "2026-07-15T00:02:44.968+00:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "harvey",
-   "board": "ashby",
-   "title": "Deal Operations Analyst",
-   "location": "Chicago",
-   "url": "https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a",
-   "posted_or_updated": "2026-10-21T02:15:28.987+00:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "harvey",
-   "board": "ashby",
-   "title": "CX Data Analyst",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/harvey/ecfc45be-fc15-4c16-a419-509c998b6c80",
-   "posted_or_updated": "2026-06-15T20:19:24.236+00:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "harvey",
-   "board": "ashby",
-   "title": "CX Data Analyst",
-   "location": "Remote",
-   "url": "https://jobs.ashbyhq.com/harvey/e69f2050-b4c0-4fbb-9852-2c60d2adbb45",
-   "posted_or_updated": "2026-06-15T20:19:41.684+00:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "harvey",
-   "board": "ashby",
-   "title": "CX Data Analyst",
-   "location": "New York",
-   "url": "https://jobs.ashbyhq.com/harvey/f8857e81-4062-4669-a7e3-7b73b114979b",
-   "posted_or_updated": "2026-06-15T20:19:44.526+00:00",
    "new_since_last_run": false
   },
   {
