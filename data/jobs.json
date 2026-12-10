@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-08T23:35:47Z",
- "count": 43,
+ "fetched_at": "2026-12-10T03:10:03Z",
+ "count": 44,
  "jobs": [
   {
    "company": "discord",
@@ -107,7 +107,7 @@
    "title": "Finance & Strategy Analyst, Product",
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8250032?gh_jid=8250032",
-   "posted_or_updated": "2026-11-30T19:46:45-05:00",
+   "posted_or_updated": "2026-12-08T19:46:23-05:00",
    "new_since_last_run": false
   },
   {
@@ -132,18 +132,18 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8971502002?gh_jid=8971502002",
-   "posted_or_updated": "2026-12-03T15:41:27-05:00",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8971503002?gh_jid=8971503002",
+   "posted_or_updated": "2026-12-03T15:42:10-05:00",
    "new_since_last_run": false
   },
   {
    "company": "brex",
    "board": "greenhouse",
    "title": "Analyst, Banking Operations (Domestic)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8971503002?gh_jid=8971503002",
-   "posted_or_updated": "2026-12-03T15:42:10-05:00",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8971502002?gh_jid=8971502002",
+   "posted_or_updated": "2026-12-03T15:41:27-05:00",
    "new_since_last_run": false
   },
   {
@@ -207,7 +207,7 @@
    "location": "New York City, NY; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
    "posted_or_updated": "2026-12-08T15:17:38-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "affirm",
@@ -235,6 +235,15 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
    "posted_or_updated": "2026-11-23T18:03:54-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "toast",
+   "board": "greenhouse",
+   "title": "Data Analyst",
+   "location": "Remote - US",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8300025",
+   "posted_or_updated": "2026-12-09T15:25:54-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "palantir",

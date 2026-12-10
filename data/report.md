@@ -1,8 +1,8 @@
-# Job feeds 2026-12-08T23:35:47Z
-43 matching roles, 1 new since last run.
+# Job feeds 2026-12-10T03:10:03Z
+44 matching roles, 1 new since last run.
 
 ## New
-- anthropic: Technical Solutions Specialist, Data Operations  (New York City, NY; San Francisco, CA) https://job-boards.greenhouse.io/anthropic/jobs/5504612008
+- toast: Data Analyst (Remote - US) https://careers.toasttab.com/jobs?gh_jid=8300025
 
 ## DEAD slugs (fix in companies.json)
 - greenhouse/udemy (HTTP 404)
