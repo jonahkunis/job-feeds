@@ -1,8 +1,9 @@
-# Job feeds 2026-12-10T03:10:03Z
-44 matching roles, 1 new since last run.
+# Job feeds 2026-12-11T05:54:53Z
+40 matching roles, 2 new since last run.
 
 ## New
-- toast: Data Analyst (Remote - US) https://careers.toasttab.com/jobs?gh_jid=8300025
+- anthropic: Enterprise Communications Specialist  (San Francisco, CA) https://job-boards.greenhouse.io/anthropic/jobs/5482209008
+- openai: Marketing Coordinator, TBPN (San Francisco) https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea
 
 ## DEAD slugs (fix in companies.json)
 - greenhouse/udemy (HTTP 404)

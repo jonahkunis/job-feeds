@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-10T03:10:03Z",
- "count": 44,
+ "fetched_at": "2026-12-11T05:54:53Z",
+ "count": 40,
  "jobs": [
   {
    "company": "discord",
@@ -122,42 +122,6 @@
   {
    "company": "brex",
    "board": "greenhouse",
-   "title": "Analyst, Banking Operations (Domestic)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8924533002?gh_jid=8924533002",
-   "posted_or_updated": "2026-12-01T11:18:04-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Analyst, Banking Operations (Domestic)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8971503002?gh_jid=8971503002",
-   "posted_or_updated": "2026-12-03T15:42:10-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Analyst, Banking Operations (Domestic)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8971502002?gh_jid=8971502002",
-   "posted_or_updated": "2026-12-03T15:41:27-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Field Marketing Coordinator, Upmarket",
-   "location": "United States",
-   "url": "https://www.brex.com/careers/8960878002?gh_jid=8960878002",
-   "posted_or_updated": "2026-12-02T16:03:46-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
    "title": "Startup Partnerships Associate",
    "location": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8864643002?gh_jid=8864643002",
@@ -179,7 +143,7 @@
    "title": "AV Operations Specialist",
    "location": "New York City, NY",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5383710008",
-   "posted_or_updated": "2026-12-01T13:29:50-05:00",
+   "posted_or_updated": "2026-12-10T15:06:58-05:00",
    "new_since_last_run": false
   },
   {
@@ -188,8 +152,17 @@
    "title": "Business Systems Analyst, New Product Introduction",
    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5416829008",
-   "posted_or_updated": "2026-12-01T13:29:50-05:00",
+   "posted_or_updated": "2026-12-10T15:06:58-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "anthropic",
+   "board": "greenhouse",
+   "title": "Enterprise Communications Specialist ",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482209008",
+   "posted_or_updated": "2026-12-10T17:07:50-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "anthropic",
@@ -197,7 +170,7 @@
    "title": "Protective Intelligence Analyst ",
    "location": "San Francisco, CA | New York City, NY | Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008",
-   "posted_or_updated": "2026-12-01T13:29:50-05:00",
+   "posted_or_updated": "2026-12-10T15:06:58-05:00",
    "new_since_last_run": false
   },
   {
@@ -206,7 +179,7 @@
    "title": "Technical Solutions Specialist, Data Operations ",
    "location": "New York City, NY; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
-   "posted_or_updated": "2026-12-08T15:17:38-05:00",
+   "posted_or_updated": "2026-12-10T15:06:58-05:00",
    "new_since_last_run": false
   },
   {
@@ -221,29 +194,11 @@
   {
    "company": "gitlab",
    "board": "greenhouse",
-   "title": "Ecosystem Operations Specialist",
-   "location": "Remote, Canada; Remote, United States",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907694002",
-   "posted_or_updated": "2026-12-01T15:06:52-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "gitlab",
-   "board": "greenhouse",
    "title": "Junior Talent Operations Specialist",
    "location": "Remote, United States",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
    "posted_or_updated": "2026-11-23T18:03:54-05:00",
    "new_since_last_run": false
-  },
-  {
-   "company": "toast",
-   "board": "greenhouse",
-   "title": "Data Analyst",
-   "location": "Remote - US",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8300025",
-   "posted_or_updated": "2026-12-09T15:25:54-05:00",
-   "new_since_last_run": true
   },
   {
    "company": "palantir",
@@ -370,6 +325,15 @@
    "url": "https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b",
    "posted_or_updated": "2026-12-04T19:57:09.720+00:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "openai",
+   "board": "ashby",
+   "title": "Marketing Coordinator, TBPN",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea",
+   "posted_or_updated": "2026-12-10T19:08:11.238+00:00",
+   "new_since_last_run": true
   },
   {
    "company": "perplexity",
