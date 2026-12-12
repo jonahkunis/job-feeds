@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-11T05:54:53Z",
- "count": 40,
+ "fetched_at": "2026-12-12T05:54:19Z",
+ "count": 48,
  "jobs": [
   {
    "company": "discord",
@@ -104,20 +104,56 @@
   {
    "company": "coinbase",
    "board": "greenhouse",
-   "title": "Finance & Strategy Analyst, Product",
-   "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8250032?gh_jid=8250032",
-   "posted_or_updated": "2026-12-08T19:46:23-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "coinbase",
-   "board": "greenhouse",
    "title": "Marketing Insights Analyst, Growth Marketing",
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
    "posted_or_updated": "2026-12-07T14:18:12-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "coinbase",
+   "board": "greenhouse",
+   "title": "Specialist, Custody Product Operations",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722",
+   "posted_or_updated": "2026-12-11T17:37:27-05:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "coinbase",
+   "board": "greenhouse",
+   "title": "Technology Controls Analyst",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288",
+   "posted_or_updated": "2026-12-11T16:41:47-05:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
+   "posted_or_updated": "2026-12-11T12:39:43-05:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
+   "posted_or_updated": "2026-12-11T12:39:41-05:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
+   "posted_or_updated": "2026-12-11T12:39:38-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "brex",
@@ -158,11 +194,20 @@
   {
    "company": "anthropic",
    "board": "greenhouse",
+   "title": "Discovery Operations Analyst",
+   "location": "New York City, NY; San Francisco, CA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
+   "posted_or_updated": "2026-12-11T23:30:00-05:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "anthropic",
+   "board": "greenhouse",
    "title": "Enterprise Communications Specialist ",
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482209008",
    "posted_or_updated": "2026-12-10T17:07:50-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "anthropic",
@@ -183,6 +228,15 @@
    "new_since_last_run": false
   },
   {
+   "company": "anthropic",
+   "board": "greenhouse",
+   "title": "Vendor Operations Specialist",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505998008",
+   "posted_or_updated": "2026-12-11T13:25:31-05:00",
+   "new_since_last_run": true
+  },
+  {
    "company": "affirm",
    "board": "greenhouse",
    "title": "Analyst, Early Career (Full Stack)",
@@ -190,6 +244,15 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003",
    "posted_or_updated": "2026-12-01T14:26:48-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "affirm",
+   "board": "greenhouse",
+   "title": "Social Media Specialist - Community, Early Career (SF)",
+   "location": "San Francisco, California, United States",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
+   "posted_or_updated": "2026-12-11T16:03:30-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "gitlab",
@@ -253,6 +316,15 @@
    "url": "https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317",
    "posted_or_updated": "2026-11-23T18:02:43.597+00:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "ramp",
+   "board": "ashby",
+   "title": "Associate Product Partnerships Manager",
+   "location": "New York, NY (HQ)",
+   "url": "https://jobs.ashbyhq.com/ramp/f9549c76-1a7b-4463-aae2-0733c15c1455",
+   "posted_or_updated": "2026-12-11T20:58:28.804+00:00",
+   "new_since_last_run": true
   },
   {
    "company": "openai",
@@ -333,7 +405,7 @@
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea",
    "posted_or_updated": "2026-12-10T19:08:11.238+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "perplexity",
