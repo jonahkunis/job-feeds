@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T05:54:19Z",
+ "fetched_at": "2026-12-13T04:31:51Z",
  "count": 48,
  "jobs": [
   {
@@ -117,7 +117,7 @@
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722",
    "posted_or_updated": "2026-12-11T17:37:27-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "coinbase",
@@ -126,7 +126,7 @@
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288",
    "posted_or_updated": "2026-12-11T16:41:47-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "brex",
@@ -135,7 +135,7 @@
    "location": "Seattle, Washington, United States",
    "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
    "posted_or_updated": "2026-12-11T12:39:43-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "brex",
@@ -144,7 +144,7 @@
    "location": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
    "posted_or_updated": "2026-12-11T12:39:41-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "brex",
@@ -153,7 +153,7 @@
    "location": "New York, New York, United States",
    "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
    "posted_or_updated": "2026-12-11T12:39:38-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "brex",
@@ -198,7 +198,7 @@
    "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
    "posted_or_updated": "2026-12-11T23:30:00-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "anthropic",
@@ -234,7 +234,7 @@
    "location": "San Francisco, CA | New York City, NY",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505998008",
    "posted_or_updated": "2026-12-11T13:25:31-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "affirm",
@@ -252,7 +252,7 @@
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
    "posted_or_updated": "2026-12-11T16:03:30-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "gitlab",
@@ -324,7 +324,7 @@
    "location": "New York, NY (HQ)",
    "url": "https://jobs.ashbyhq.com/ramp/f9549c76-1a7b-4463-aae2-0733c15c1455",
    "posted_or_updated": "2026-12-11T20:58:28.804+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "openai",
