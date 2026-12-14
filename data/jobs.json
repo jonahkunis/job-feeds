@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T04:31:51Z",
+ "fetched_at": "2026-12-14T03:48:30Z",
  "count": 48,
  "jobs": [
   {
@@ -132,15 +132,6 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
-   "posted_or_updated": "2026-12-11T12:39:43-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Commissions Analyst",
    "location": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
    "posted_or_updated": "2026-12-11T12:39:41-05:00",
@@ -153,6 +144,15 @@
    "location": "New York, New York, United States",
    "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
    "posted_or_updated": "2026-12-11T12:39:38-05:00",
+   "new_since_last_run": false
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
+   "posted_or_updated": "2026-12-11T12:39:43-05:00",
    "new_since_last_run": false
   },
   {
@@ -251,7 +251,7 @@
    "title": "Social Media Specialist - Community, Early Career (SF)",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
-   "posted_or_updated": "2026-12-11T16:03:30-05:00",
+   "posted_or_updated": "2026-12-13T16:52:20-05:00",
    "new_since_last_run": false
   },
   {
