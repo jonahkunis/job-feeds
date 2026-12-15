@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-14T03:48:30Z",
- "count": 48,
+ "fetched_at": "2026-12-15T10:06:34Z",
+ "count": 50,
  "jobs": [
   {
    "company": "discord",
@@ -66,15 +66,6 @@
    "new_since_last_run": false
   },
   {
-   "company": "lyft",
-   "board": "greenhouse",
-   "title": "Digital Ad Ops Coordinator, Lyft Ads",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8927244002?gh_jid=8927244002",
-   "posted_or_updated": "2026-11-10T10:52:40-05:00",
-   "new_since_last_run": false
-  },
-  {
    "company": "robinhood",
    "board": "greenhouse",
    "title": "Accounts Receivable Operations Analyst",
@@ -107,7 +98,7 @@
    "title": "Marketing Insights Analyst, Growth Marketing",
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
-   "posted_or_updated": "2026-12-07T14:18:12-05:00",
+   "posted_or_updated": "2026-12-14T13:16:30-05:00",
    "new_since_last_run": false
   },
   {
@@ -132,9 +123,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
-   "posted_or_updated": "2026-12-11T12:39:41-05:00",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
+   "posted_or_updated": "2026-12-11T12:39:43-05:00",
    "new_since_last_run": false
   },
   {
@@ -150,9 +141,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
-   "posted_or_updated": "2026-12-11T12:39:43-05:00",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
+   "posted_or_updated": "2026-12-11T12:39:41-05:00",
    "new_since_last_run": false
   },
   {
@@ -212,15 +203,6 @@
   {
    "company": "anthropic",
    "board": "greenhouse",
-   "title": "Protective Intelligence Analyst ",
-   "location": "San Francisco, CA | New York City, NY | Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008",
-   "posted_or_updated": "2026-12-10T15:06:58-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "anthropic",
-   "board": "greenhouse",
    "title": "Technical Solutions Specialist, Data Operations ",
    "location": "New York City, NY; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
@@ -262,6 +244,15 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
    "posted_or_updated": "2026-11-23T18:03:54-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "roku",
+   "board": "greenhouse",
+   "title": "Analyst, Inventory Enablement and Optimization",
+   "location": "New York, New York",
+   "url": "https://www.weareroku.com/jobs/8485190?gh_jid=8485190",
+   "posted_or_updated": "2026-12-14T16:53:07-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "palantir",
@@ -419,6 +410,15 @@
   {
    "company": "harvey",
    "board": "ashby",
+   "title": "Deal Operations Analyst",
+   "location": "Chicago",
+   "url": "https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a",
+   "posted_or_updated": "2026-12-14T23:44:10.328+00:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "harvey",
+   "board": "ashby",
    "title": "Field Marketing Coordinator",
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf",
@@ -433,6 +433,24 @@
    "url": "https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8",
    "posted_or_updated": "2026-11-14T21:05:16.235+00:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "harvey",
+   "board": "ashby",
+   "title": "Deal Operations Analyst",
+   "location": "New York",
+   "url": "https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59",
+   "posted_or_updated": "2026-12-15T02:36:56.265+00:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "harvey",
+   "board": "ashby",
+   "title": "Deal Operations Analyst",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/harvey/2ccccf84-18e7-427b-a9d2-78752ffd0afd",
+   "posted_or_updated": "2026-12-15T02:37:26.984+00:00",
+   "new_since_last_run": true
   }
  ],
  "dead_slugs": [
