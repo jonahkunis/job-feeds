@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-16T05:58:27Z",
- "count": 47,
+ "fetched_at": "2026-12-16T21:07:30Z",
+ "count": 50,
  "jobs": [
   {
    "company": "discord",
@@ -41,6 +41,15 @@
   {
    "company": "stripe",
    "board": "greenhouse",
+   "title": "People Operations Specialist, Offboarding",
+   "location": "Remote California, USA",
+   "url": "https://stripe.com/jobs/search?gh_jid=8438352",
+   "posted_or_updated": "2026-12-16T07:21:35-05:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "stripe",
+   "board": "greenhouse",
    "title": "Renewals Analyst",
    "location": "Chicago, IL",
    "url": "https://stripe.com/jobs/search?gh_jid=8230306",
@@ -73,6 +82,15 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407",
    "posted_or_updated": "2026-12-04T10:00:21-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "robinhood",
+   "board": "greenhouse",
+   "title": "Finance & Strategy Analyst",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660",
+   "posted_or_updated": "2026-12-16T15:51:15-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "coinbase",
@@ -123,18 +141,18 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
-   "posted_or_updated": "2026-12-11T12:39:38-05:00",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
+   "posted_or_updated": "2026-12-11T12:39:43-05:00",
    "new_since_last_run": false
   },
   {
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
-   "posted_or_updated": "2026-12-11T12:39:43-05:00",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
+   "posted_or_updated": "2026-12-11T12:39:38-05:00",
    "new_since_last_run": false
   },
   {
@@ -262,6 +280,15 @@
    "url": "https://jobs.lever.co/palantir/5174e95b-2e0a-46f8-8db7-e2c837a0ac94",
    "posted_or_updated": "2023-11-28T00:21:36.737000",
    "new_since_last_run": false
+  },
+  {
+   "company": "ramp",
+   "board": "ashby",
+   "title": "Sales Development Representative | New Grad",
+   "location": "New York, NY (HQ)",
+   "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+   "posted_or_updated": "2026-12-16T18:10:46.344+00:00",
+   "new_since_last_run": true
   },
   {
    "company": "ramp",
