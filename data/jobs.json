@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-15T10:06:34Z",
- "count": 50,
+ "fetched_at": "2026-12-16T05:58:27Z",
+ "count": 47,
  "jobs": [
   {
    "company": "discord",
@@ -32,19 +32,10 @@
   {
    "company": "stripe",
    "board": "greenhouse",
-   "title": "AMER Data Analyst - Sales Strategy and Operations",
-   "location": "Chicago, US Remote, SF, NYC, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8354566",
-   "posted_or_updated": "2026-11-19T12:12:31-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "stripe",
-   "board": "greenhouse",
    "title": "Data Analyst",
    "location": "US",
    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
-   "posted_or_updated": "2026-11-19T12:12:18-05:00",
+   "posted_or_updated": "2026-12-15T17:31:40-05:00",
    "new_since_last_run": false
   },
   {
@@ -53,7 +44,7 @@
    "title": "Renewals Analyst",
    "location": "Chicago, IL",
    "url": "https://stripe.com/jobs/search?gh_jid=8230306",
-   "posted_or_updated": "2026-11-19T12:12:27-05:00",
+   "posted_or_updated": "2026-12-15T17:31:48-05:00",
    "new_since_last_run": false
   },
   {
@@ -62,7 +53,7 @@
    "title": "Sales Strategy & Operations Analyst ",
    "location": "Chicago",
    "url": "https://stripe.com/jobs/search?gh_jid=8164674",
-   "posted_or_updated": "2026-11-19T12:12:24-05:00",
+   "posted_or_updated": "2026-12-15T17:31:46-05:00",
    "new_since_last_run": false
   },
   {
@@ -123,9 +114,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
-   "posted_or_updated": "2026-12-11T12:39:43-05:00",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
+   "posted_or_updated": "2026-12-11T12:39:41-05:00",
    "new_since_last_run": false
   },
   {
@@ -141,9 +132,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
-   "posted_or_updated": "2026-12-11T12:39:41-05:00",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
+   "posted_or_updated": "2026-12-11T12:39:43-05:00",
    "new_since_last_run": false
   },
   {
@@ -206,16 +197,7 @@
    "title": "Technical Solutions Specialist, Data Operations ",
    "location": "New York City, NY; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
-   "posted_or_updated": "2026-12-10T15:06:58-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "anthropic",
-   "board": "greenhouse",
-   "title": "Vendor Operations Specialist",
-   "location": "San Francisco, CA | New York City, NY",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505998008",
-   "posted_or_updated": "2026-12-11T13:25:31-05:00",
+   "posted_or_updated": "2026-12-15T09:57:28-05:00",
    "new_since_last_run": false
   },
   {
@@ -233,7 +215,7 @@
    "title": "Social Media Specialist - Community, Early Career (SF)",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
-   "posted_or_updated": "2026-12-13T16:52:20-05:00",
+   "posted_or_updated": "2026-12-15T17:25:01-05:00",
    "new_since_last_run": false
   },
   {
@@ -251,8 +233,8 @@
    "title": "Analyst, Inventory Enablement and Optimization",
    "location": "New York, New York",
    "url": "https://www.weareroku.com/jobs/8485190?gh_jid=8485190",
-   "posted_or_updated": "2026-12-14T16:53:07-05:00",
-   "new_since_last_run": true
+   "posted_or_updated": "2026-12-15T11:12:31-05:00",
+   "new_since_last_run": false
   },
   {
    "company": "palantir",
@@ -390,15 +372,6 @@
    "new_since_last_run": false
   },
   {
-   "company": "openai",
-   "board": "ashby",
-   "title": "Marketing Coordinator, TBPN",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea",
-   "posted_or_updated": "2026-12-10T19:08:11.238+00:00",
-   "new_since_last_run": false
-  },
-  {
    "company": "perplexity",
    "board": "ashby",
    "title": "Associate Product Marketing Manager",
@@ -414,7 +387,7 @@
    "location": "Chicago",
    "url": "https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a",
    "posted_or_updated": "2026-12-14T23:44:10.328+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "harvey",
@@ -441,7 +414,7 @@
    "location": "New York",
    "url": "https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59",
    "posted_or_updated": "2026-12-15T02:36:56.265+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "harvey",
@@ -450,7 +423,7 @@
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/harvey/2ccccf84-18e7-427b-a9d2-78752ffd0afd",
    "posted_or_updated": "2026-12-15T02:37:26.984+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   }
  ],
  "dead_slugs": [
