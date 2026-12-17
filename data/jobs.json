@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-16T21:07:30Z",
- "count": 50,
+ "fetched_at": "2026-12-17T17:56:38Z",
+ "count": 51,
  "jobs": [
   {
    "company": "discord",
@@ -45,7 +45,7 @@
    "location": "Remote California, USA",
    "url": "https://stripe.com/jobs/search?gh_jid=8438352",
    "posted_or_updated": "2026-12-16T07:21:35-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "stripe",
@@ -89,8 +89,8 @@
    "title": "Finance & Strategy Analyst",
    "location": "New York, NY",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660",
-   "posted_or_updated": "2026-12-16T15:51:15-05:00",
-   "new_since_last_run": true
+   "posted_or_updated": "2026-12-17T12:05:17-05:00",
+   "new_since_last_run": false
   },
   {
    "company": "coinbase",
@@ -132,15 +132,6 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
-   "posted_or_updated": "2026-12-11T12:39:41-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Commissions Analyst",
    "location": "Seattle, Washington, United States",
    "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
    "posted_or_updated": "2026-12-11T12:39:43-05:00",
@@ -153,6 +144,15 @@
    "location": "New York, New York, United States",
    "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
    "posted_or_updated": "2026-12-11T12:39:38-05:00",
+   "new_since_last_run": false
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
+   "posted_or_updated": "2026-12-11T12:39:41-05:00",
    "new_since_last_run": false
   },
   {
@@ -233,8 +233,17 @@
    "title": "Social Media Specialist - Community, Early Career (SF)",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
-   "posted_or_updated": "2026-12-15T17:25:01-05:00",
+   "posted_or_updated": "2026-12-17T09:38:58-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "peloton",
+   "board": "greenhouse",
+   "title": "Coordinator, Content Operations - Creative",
+   "location": "New York, New York",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8413965",
+   "posted_or_updated": "2026-12-17T11:33:43-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "gitlab",
@@ -288,7 +297,7 @@
    "location": "New York, NY (HQ)",
    "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
    "posted_or_updated": "2026-12-16T18:10:46.344+00:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "ramp",
