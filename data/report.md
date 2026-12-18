@@ -1,8 +1,11 @@
-# Job feeds 2026-12-17T17:56:38Z
-51 matching roles, 1 new since last run.
+# Job feeds 2026-12-18T17:43:55Z
+54 matching roles, 4 new since last run.
 
 ## New
-- peloton: Coordinator, Content Operations - Creative (New York, New York) https://careers.onepeloton.com/en/all-jobs/?gh_jid=8413965
+- stripe: Finance & Strategy Analyst Rotational Program (San Francisco) https://stripe.com/jobs/search?gh_jid=8325189
+- robinhood: PeopleX Operations Specialist (Chicago, IL; Menlo Park, CA; New York, NY) https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344
+- robinhood: Workplace Operations Specialist (New York, NY) https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277
+- sofi: Marketing Affiliates Specialist (United States) https://sofi.com/careers/job/8237964003?gh_jid=8237964003
 
 ## DEAD slugs (fix in companies.json)
 - greenhouse/udemy (HTTP 404)

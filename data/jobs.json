@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-17T17:56:38Z",
- "count": 51,
+ "fetched_at": "2026-12-18T17:43:55Z",
+ "count": 54,
  "jobs": [
   {
    "company": "discord",
@@ -37,6 +37,15 @@
    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
    "posted_or_updated": "2026-12-15T17:31:40-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "stripe",
+   "board": "greenhouse",
+   "title": "Finance & Strategy Analyst Rotational Program",
+   "location": "San Francisco",
+   "url": "https://stripe.com/jobs/search?gh_jid=8325189",
+   "posted_or_updated": "2026-12-17T14:55:03-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "stripe",
@@ -93,13 +102,22 @@
    "new_since_last_run": false
   },
   {
-   "company": "coinbase",
+   "company": "robinhood",
    "board": "greenhouse",
-   "title": "Brand Partnership Associate, Sports",
-   "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156",
-   "posted_or_updated": "2026-11-30T19:07:05-05:00",
-   "new_since_last_run": false
+   "title": "PeopleX Operations Specialist",
+   "location": "Chicago, IL; Menlo Park, CA; New York, NY",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344",
+   "posted_or_updated": "2026-12-17T17:59:06-05:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "robinhood",
+   "board": "greenhouse",
+   "title": "Workplace Operations Specialist",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277",
+   "posted_or_updated": "2026-12-18T11:23:33-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "coinbase",
@@ -134,7 +152,7 @@
    "title": "Commissions Analyst",
    "location": "Seattle, Washington, United States",
    "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
-   "posted_or_updated": "2026-12-11T12:39:43-05:00",
+   "posted_or_updated": "2026-12-18T12:00:00-05:00",
    "new_since_last_run": false
   },
   {
@@ -143,7 +161,7 @@
    "title": "Commissions Analyst",
    "location": "New York, New York, United States",
    "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
-   "posted_or_updated": "2026-12-11T12:39:38-05:00",
+   "posted_or_updated": "2026-12-18T11:59:26-05:00",
    "new_since_last_run": false
   },
   {
@@ -152,7 +170,7 @@
    "title": "Commissions Analyst",
    "location": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
-   "posted_or_updated": "2026-12-11T12:39:41-05:00",
+   "posted_or_updated": "2026-12-18T11:59:42-05:00",
    "new_since_last_run": false
   },
   {
@@ -242,8 +260,8 @@
    "title": "Coordinator, Content Operations - Creative",
    "location": "New York, New York",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8413965",
-   "posted_or_updated": "2026-12-17T11:33:43-05:00",
-   "new_since_last_run": true
+   "posted_or_updated": "2026-12-18T11:47:37-05:00",
+   "new_since_last_run": false
   },
   {
    "company": "gitlab",
@@ -262,6 +280,15 @@
    "url": "https://www.weareroku.com/jobs/8485190?gh_jid=8485190",
    "posted_or_updated": "2026-12-15T11:12:31-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "sofi",
+   "board": "greenhouse",
+   "title": "Marketing Affiliates Specialist",
+   "location": "United States",
+   "url": "https://sofi.com/careers/job/8237964003?gh_jid=8237964003",
+   "posted_or_updated": "2026-12-17T13:46:57-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "palantir",
