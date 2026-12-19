@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-18T17:43:55Z",
- "count": 54,
+ "fetched_at": "2026-12-19T17:08:29Z",
+ "count": 55,
  "jobs": [
   {
    "company": "discord",
@@ -45,7 +45,7 @@
    "location": "San Francisco",
    "url": "https://stripe.com/jobs/search?gh_jid=8325189",
    "posted_or_updated": "2026-12-17T14:55:03-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "stripe",
@@ -108,7 +108,7 @@
    "location": "Chicago, IL; Menlo Park, CA; New York, NY",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344",
    "posted_or_updated": "2026-12-17T17:59:06-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "robinhood",
@@ -117,16 +117,16 @@
    "location": "New York, NY",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277",
    "posted_or_updated": "2026-12-18T11:23:33-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "coinbase",
    "board": "greenhouse",
-   "title": "Marketing Insights Analyst, Growth Marketing",
+   "title": "People Operations Associate Generalist",
    "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
-   "posted_or_updated": "2026-12-14T13:16:30-05:00",
-   "new_since_last_run": false
+   "url": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912",
+   "posted_or_updated": "2026-12-18T16:54:05-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "coinbase",
@@ -150,9 +150,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
-   "posted_or_updated": "2026-12-18T12:00:00-05:00",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
+   "posted_or_updated": "2026-12-18T11:59:42-05:00",
    "new_since_last_run": false
   },
   {
@@ -168,9 +168,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
-   "posted_or_updated": "2026-12-18T11:59:42-05:00",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
+   "posted_or_updated": "2026-12-18T12:00:00-05:00",
    "new_since_last_run": false
   },
   {
@@ -269,7 +269,7 @@
    "title": "Junior Talent Operations Specialist",
    "location": "Remote, United States",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
-   "posted_or_updated": "2026-11-23T18:03:54-05:00",
+   "posted_or_updated": "2026-12-18T16:06:59-05:00",
    "new_since_last_run": false
   },
   {
@@ -288,6 +288,15 @@
    "location": "United States",
    "url": "https://sofi.com/careers/job/8237964003?gh_jid=8237964003",
    "posted_or_updated": "2026-12-17T13:46:57-05:00",
+   "new_since_last_run": false
+  },
+  {
+   "company": "toast",
+   "board": "greenhouse",
+   "title": "Product Analyst",
+   "location": "Remote, US ",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8494905",
+   "posted_or_updated": "2026-12-18T13:54:34-05:00",
    "new_since_last_run": true
   },
   {

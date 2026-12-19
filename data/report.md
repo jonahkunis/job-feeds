@@ -1,11 +1,9 @@
-# Job feeds 2026-12-18T17:43:55Z
-54 matching roles, 4 new since last run.
+# Job feeds 2026-12-19T17:08:29Z
+55 matching roles, 2 new since last run.
 
 ## New
-- stripe: Finance & Strategy Analyst Rotational Program (San Francisco) https://stripe.com/jobs/search?gh_jid=8325189
-- robinhood: PeopleX Operations Specialist (Chicago, IL; Menlo Park, CA; New York, NY) https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344
-- robinhood: Workplace Operations Specialist (New York, NY) https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277
-- sofi: Marketing Affiliates Specialist (United States) https://sofi.com/careers/job/8237964003?gh_jid=8237964003
+- coinbase: People Operations Associate Generalist (Remote - USA) https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912
+- toast: Product Analyst (Remote, US ) https://careers.toasttab.com/jobs?gh_jid=8494905
 
 ## DEAD slugs (fix in companies.json)
 - greenhouse/udemy (HTTP 404)
