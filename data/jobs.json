@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T17:08:29Z",
+ "fetched_at": "2026-12-20T17:21:33Z",
  "count": 55,
  "jobs": [
   {
@@ -126,7 +126,7 @@
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912",
    "posted_or_updated": "2026-12-18T16:54:05-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "coinbase",
@@ -150,6 +150,15 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
+   "posted_or_updated": "2026-12-18T12:00:00-05:00",
+   "new_since_last_run": false
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
    "location": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
    "posted_or_updated": "2026-12-18T11:59:42-05:00",
@@ -162,15 +171,6 @@
    "location": "New York, New York, United States",
    "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
    "posted_or_updated": "2026-12-18T11:59:26-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Commissions Analyst",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
-   "posted_or_updated": "2026-12-18T12:00:00-05:00",
    "new_since_last_run": false
   },
   {
@@ -297,7 +297,7 @@
    "location": "Remote, US ",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8494905",
    "posted_or_updated": "2026-12-18T13:54:34-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "palantir",
