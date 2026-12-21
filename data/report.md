@@ -1,8 +1,8 @@
-# Job feeds 2026-12-20T17:21:33Z
-55 matching roles, 0 new since last run.
+# Job feeds 2026-12-21T21:06:10Z
+56 matching roles, 1 new since last run.
 
 ## New
-- none
+- anthropic: Sanctions Operations Analyst (San Francisco, CA | New York City, NY) https://job-boards.greenhouse.io/anthropic/jobs/5515221008
 
 ## DEAD slugs (fix in companies.json)
 - greenhouse/udemy (HTTP 404)

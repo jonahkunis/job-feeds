@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-20T17:21:33Z",
- "count": 55,
+ "fetched_at": "2026-12-21T21:06:10Z",
+ "count": 56,
  "jobs": [
   {
    "company": "discord",
@@ -53,7 +53,7 @@
    "title": "People Operations Specialist, Offboarding",
    "location": "Remote California, USA",
    "url": "https://stripe.com/jobs/search?gh_jid=8438352",
-   "posted_or_updated": "2026-12-16T07:21:35-05:00",
+   "posted_or_updated": "2026-12-21T15:12:35-05:00",
    "new_since_last_run": false
   },
   {
@@ -125,7 +125,7 @@
    "title": "People Operations Associate Generalist",
    "location": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912",
-   "posted_or_updated": "2026-12-18T16:54:05-05:00",
+   "posted_or_updated": "2026-12-21T14:56:18-05:00",
    "new_since_last_run": false
   },
   {
@@ -230,6 +230,15 @@
   {
    "company": "anthropic",
    "board": "greenhouse",
+   "title": "Sanctions Operations Analyst",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515221008",
+   "posted_or_updated": "2026-12-21T13:49:25-05:00",
+   "new_since_last_run": true
+  },
+  {
+   "company": "anthropic",
+   "board": "greenhouse",
    "title": "Technical Solutions Specialist, Data Operations ",
    "location": "New York City, NY; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
@@ -251,7 +260,7 @@
    "title": "Social Media Specialist - Community, Early Career (SF)",
    "location": "San Francisco, California, United States",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
-   "posted_or_updated": "2026-12-17T09:38:58-05:00",
+   "posted_or_updated": "2026-12-21T15:09:47-05:00",
    "new_since_last_run": false
   },
   {
@@ -269,7 +278,7 @@
    "title": "Junior Talent Operations Specialist",
    "location": "Remote, United States",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
-   "posted_or_updated": "2026-12-18T16:06:59-05:00",
+   "posted_or_updated": "2026-12-21T12:32:48-05:00",
    "new_since_last_run": false
   },
   {
