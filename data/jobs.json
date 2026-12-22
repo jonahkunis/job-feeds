@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-21T21:06:10Z",
- "count": 56,
+ "fetched_at": "2026-12-22T19:22:46Z",
+ "count": 58,
  "jobs": [
   {
    "company": "discord",
@@ -35,7 +35,7 @@
    "title": "Data Analyst",
    "location": "US",
    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
-   "posted_or_updated": "2026-12-15T17:31:40-05:00",
+   "posted_or_updated": "2026-12-21T12:41:52-05:00",
    "new_since_last_run": false
   },
   {
@@ -150,6 +150,15 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
+   "posted_or_updated": "2026-12-18T11:59:26-05:00",
+   "new_since_last_run": false
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
    "location": "Seattle, Washington, United States",
    "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
    "posted_or_updated": "2026-12-18T12:00:00-05:00",
@@ -162,15 +171,6 @@
    "location": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
    "posted_or_updated": "2026-12-18T11:59:42-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Commissions Analyst",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
-   "posted_or_updated": "2026-12-18T11:59:26-05:00",
    "new_since_last_run": false
   },
   {
@@ -190,6 +190,15 @@
    "url": "https://www.brex.com/careers/8864648002?gh_jid=8864648002",
    "posted_or_updated": "2026-12-01T11:17:57-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "gusto",
+   "board": "greenhouse",
+   "title": "AI Quality and Evals Analyst",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
+   "posted_or_updated": "2026-12-22T13:32:42-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "anthropic",
@@ -231,10 +240,10 @@
    "company": "anthropic",
    "board": "greenhouse",
    "title": "Sanctions Operations Analyst",
-   "location": "San Francisco, CA | New York City, NY",
+   "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515221008",
-   "posted_or_updated": "2026-12-21T13:49:25-05:00",
-   "new_since_last_run": true
+   "posted_or_updated": "2026-12-21T21:46:39-05:00",
+   "new_since_last_run": false
   },
   {
    "company": "anthropic",
@@ -244,6 +253,15 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
    "posted_or_updated": "2026-12-15T09:57:28-05:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "affirm",
+   "board": "greenhouse",
+   "title": "Analyst",
+   "location": "Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003",
+   "posted_or_updated": "2026-12-22T11:53:02-05:00",
+   "new_since_last_run": true
   },
   {
    "company": "affirm",
@@ -278,7 +296,7 @@
    "title": "Junior Talent Operations Specialist",
    "location": "Remote, United States",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
-   "posted_or_updated": "2026-12-21T12:32:48-05:00",
+   "posted_or_updated": "2026-12-22T11:46:53-05:00",
    "new_since_last_run": false
   },
   {
@@ -509,6 +527,7 @@
  ],
  "dead_slugs": [
   "greenhouse/udemy (HTTP 404)",
+  "ashby/deel (HTTP 404)",
   "ashby/cursor (HTTP 404)"
  ]
 }
