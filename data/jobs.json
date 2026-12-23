@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T19:22:46Z",
+ "fetched_at": "2026-12-23T19:01:46Z",
  "count": 58,
  "jobs": [
   {
@@ -51,9 +51,9 @@
    "company": "stripe",
    "board": "greenhouse",
    "title": "People Operations Specialist, Offboarding",
-   "location": "Remote California, USA",
+   "location": "Remote - California, US",
    "url": "https://stripe.com/jobs/search?gh_jid=8438352",
-   "posted_or_updated": "2026-12-21T15:12:35-05:00",
+   "posted_or_updated": "2026-12-23T06:12:03-05:00",
    "new_since_last_run": false
   },
   {
@@ -150,9 +150,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
-   "posted_or_updated": "2026-12-18T11:59:26-05:00",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
+   "posted_or_updated": "2026-12-18T11:59:42-05:00",
    "new_since_last_run": false
   },
   {
@@ -168,9 +168,9 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
-   "posted_or_updated": "2026-12-18T11:59:42-05:00",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
+   "posted_or_updated": "2026-12-18T11:59:26-05:00",
    "new_since_last_run": false
   },
   {
@@ -198,7 +198,7 @@
    "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
    "posted_or_updated": "2026-12-22T13:32:42-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "anthropic",
@@ -261,7 +261,7 @@
    "location": "Remote US",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003",
    "posted_or_updated": "2026-12-22T11:53:02-05:00",
-   "new_since_last_run": true
+   "new_since_last_run": false
   },
   {
    "company": "affirm",
