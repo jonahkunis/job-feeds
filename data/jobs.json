@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-23T19:01:46Z",
- "count": 58,
+ "fetched_at": "2026-12-24T18:48:12Z",
+ "count": 57,
  "jobs": [
   {
    "company": "discord",
@@ -150,15 +150,6 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
-   "posted_or_updated": "2026-12-18T11:59:42-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Commissions Analyst",
    "location": "Seattle, Washington, United States",
    "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
    "posted_or_updated": "2026-12-18T12:00:00-05:00",
@@ -171,6 +162,15 @@
    "location": "New York, New York, United States",
    "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
    "posted_or_updated": "2026-12-18T11:59:26-05:00",
+   "new_since_last_run": false
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
+   "posted_or_updated": "2026-12-18T11:59:42-05:00",
    "new_since_last_run": false
   },
   {
@@ -197,7 +197,7 @@
    "title": "AI Quality and Evals Analyst",
    "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
-   "posted_or_updated": "2026-12-22T13:32:42-05:00",
+   "posted_or_updated": "2026-12-23T15:54:29-05:00",
    "new_since_last_run": false
   },
   {
@@ -252,15 +252,6 @@
    "location": "New York City, NY; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
    "posted_or_updated": "2026-12-15T09:57:28-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "affirm",
-   "board": "greenhouse",
-   "title": "Analyst",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003",
-   "posted_or_updated": "2026-12-22T11:53:02-05:00",
    "new_since_last_run": false
   },
   {
@@ -419,20 +410,20 @@
   {
    "company": "openai",
    "board": "ashby",
-   "title": "Partnerships & External Affairs Associate, Global Affairs",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96",
-   "posted_or_updated": "2026-11-12T06:07:56.918+00:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "openai",
-   "board": "ashby",
    "title": "Threat Operations Specialist",
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6",
    "posted_or_updated": "2026-12-01T01:04:47.262+00:00",
    "new_since_last_run": false
+  },
+  {
+   "company": "openai",
+   "board": "ashby",
+   "title": "Technical Intelligence Analyst, Data",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083",
+   "posted_or_updated": "2026-12-23T21:13:55.099+00:00",
+   "new_since_last_run": true
   },
   {
    "company": "openai",
