@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-27T18:05:47Z",
- "count": 56,
+ "fetched_at": "2026-12-28T22:32:14Z",
+ "count": 55,
  "jobs": [
   {
    "company": "discord",
@@ -141,15 +141,6 @@
    "company": "brex",
    "board": "greenhouse",
    "title": "Commissions Analyst",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
-   "posted_or_updated": "2026-12-18T11:59:26-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "brex",
-   "board": "greenhouse",
-   "title": "Commissions Analyst",
    "location": "Seattle, Washington, United States",
    "url": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
    "posted_or_updated": "2026-12-18T12:00:00-05:00",
@@ -162,6 +153,15 @@
    "location": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
    "posted_or_updated": "2026-12-18T11:59:42-05:00",
+   "new_since_last_run": false
+  },
+  {
+   "company": "brex",
+   "board": "greenhouse",
+   "title": "Commissions Analyst",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8983321002?gh_jid=8983321002",
+   "posted_or_updated": "2026-12-18T11:59:26-05:00",
    "new_since_last_run": false
   },
   {
@@ -207,15 +207,6 @@
    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5416829008",
    "posted_or_updated": "2026-12-10T15:06:58-05:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "anthropic",
-   "board": "greenhouse",
-   "title": "Discovery Operations Analyst",
-   "location": "New York City, NY; San Francisco, CA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
-   "posted_or_updated": "2026-12-11T23:30:00-05:00",
    "new_since_last_run": false
   },
   {
