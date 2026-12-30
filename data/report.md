@@ -1,5 +1,5 @@
-# Job feeds 2026-12-29T20:00:21Z
-55 matching roles, 0 new since last run.
+# Job feeds 2026-12-30T23:39:39Z
+54 matching roles, 0 new since last run.
 
 ## New
 - none

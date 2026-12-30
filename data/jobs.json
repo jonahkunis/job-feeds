@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-29T20:00:21Z",
- "count": 55,
+ "fetched_at": "2026-12-30T23:39:39Z",
+ "count": 54,
  "jobs": [
   {
    "company": "discord",
@@ -333,15 +333,6 @@
    "location": "New York, NY (HQ)",
    "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
    "posted_or_updated": "2026-12-16T18:10:46.344+00:00",
-   "new_since_last_run": false
-  },
-  {
-   "company": "ramp",
-   "board": "ashby",
-   "title": "Associate, Deal Operations",
-   "location": "San Francisco, CA",
-   "url": "https://jobs.ashbyhq.com/ramp/7e531974-caac-46a2-804e-c6c3140bfda4",
-   "posted_or_updated": "2026-10-15T13:17:35.182+00:00",
    "new_since_last_run": false
   },
   {
